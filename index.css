@@ -6,13 +6,17 @@
 .cabecalho{
     width: 100%;
     height: 100px;
-    background: linear-gradient(to right, #f2f2f2, #e0e0e0);
-    backdrop-filter: blur(6px);
+    background: linear-gradient(to right, #f2f2f2, #e0e0e0) hidden;
+    backdrop-filter: blur(6px) hidden;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: #fff;
     text-align: center;
     align-items: center;
     justify-content: space-between;
     display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 .logo-titulo img{
     width: 290px;
@@ -50,7 +54,7 @@
     width: 150px;
     height: 50px;
     font-weight: bold;
-    background-color: rgb(31, 31, 228);
+    background: linear-gradient(to right, #0044ff, #007bff);
     color: #fff;
     border: none;
     padding: 10px 40px;
@@ -58,6 +62,9 @@
     cursor: pointer;
     margin-right: 70px;
     transition: all 0.3s ease;
+}
+.solicitar-servico button:hover{
+    transform: scale(1.1);
 }
 .banner{
     width: 100%;
@@ -83,7 +90,7 @@
     color: rgb(31, 31, 228);
 }
 .titulo-esquerda h1{
-    font-size:30pt;
+    font-size:38pt;
     font-weight: bold;
     margin-bottom: 10px;
 }
@@ -137,8 +144,9 @@
     margin-bottom: 40px;
 }
 .btn1{
-    background-color: rgb(31, 31, 228);
+    background: linear-gradient(to right, #0044ff, #007bff);
     color: #fff;
+    border: none;
     margin-right: 10px;
 }
 .btn2{
@@ -155,7 +163,7 @@
     font-size: 18pt;
 }
 .rede-socias-esquerda div{
-    border: 1px solid rgb(31, 31, 228);
+    border: 1px solid #e0e0e0;
     padding: 18px;
     border-radius: 6px;
     transition: 0.3s ease;
@@ -164,4 +172,289 @@
 .rede-socias-esquerda div:hover{
     transform: scale(1.2);
 }
+.sobre-mim{
+    width: 100%;
+    height: auto;
+    background: #e0e0e0;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+.conteudo-sobre-mim-esquerda{
+    border: 1px solid #000 hidden;
+    width: 40%;
+    height: 344px;
+    margin: 50px;
+    border-radius: 8px;
+}
+.conteudo-sobre-mim-esquerda img{
+    width: 450px;
+    height: 340px;
+    transition: 0.5s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    cursor: pointer;
+    object-fit: cover;
+}
+.conteudo-sobre-mim-esquerda img:hover{
+    transform: scale(1.1);
+}
+.conteudo-sobre-mim-direita{
+    border: 1px solid #000 hidden;
+    width: 60%;
+    margin: 50px;
+}
+.paragrafo-sobre-mim-direita{
+    width: 70%;
+    border:  1px solid #f00 hidden;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+.titulo-sobre-mim-direita h1, h2{
+    border: 1px solid #000 hidden;
+}
+.titulo-sobre-mim-direita h2{
+    font-size: 14pt;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: rgb(31, 31, 228);
+    text-transform: uppercase;
+}
+.titulo-sobre-mim-direita h1{
+    font-size: 30pt;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.botao-sobre-mim-direita button{
+    width: 250px;
+    height: 40px hidden;
+    padding: 25px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    margin-bottom: 40px;
+    background: linear-gradient(to right, #0044ff, #007bff);
+    color: #fff;
+    border: none;
+}
+.habilidade{
+    width: 100%;
+    height: auto;
+    padding: 20px;
+}
+.titulo-habilidade{
+    text-align: center;
+    border: 1px solid #000 hidden;
+    margin-bottom: 20px;
+}
+.titulo-habilidade h2{
+    font-size: 16pt;
+    color: #0044ff;
+}
 
+.cards-habilidade{
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    display: flex;
+    gap: 40px;
+}
+.cards{
+    cursor: pointer;
+    width: 100px;
+    margin-bottom: 50px;
+    height: 100px;
+    border: 1px solid #e0e0e0;
+    padding: 18px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+    text-align: center;
+}
+.cards:hover{
+    transform: scale(1.1);
+}
+.img-habilidade img{
+    width: 40px;
+    margin-bottom: 10px;
+}
+.projectos{
+    width: 100%;
+    height: auto;
+    background: #e0e0e0;
+    padding: 20px;
+}
+.titulo-projectos{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.titulo-projectos h2{
+    color: #0044ff;
+    font-size: 16pt;
+}
+.card-projecto{
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    display: flex;
+    gap: 40px;
+}
+.projecto-cards{
+    width: 300px;
+    border: 1px solid #ccc;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.projecto-img{
+    width: 300px;
+    border: 1px solid #000 hidden;
+    height: 125px;
+}
+.projecto-img img{
+    width: 299px;
+    height: 125px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.projecto-titulo h1{
+    padding: 5px 5px 2px 5px;
+    font-size: 24px;
+    margin: 10px 10px 5px 10px;
+}
+.projecto-paragrafo p{
+    border: 1px solid #000 hidden;
+    padding: 5px;
+    width: 100%;
+    margin: 10px;
+}
+.ver-projecto{
+    border: 1px solid #000 hidden;
+    margin: 10px;
+    padding: 5px;
+    font-weight: bold;
+}
+.ver-projecto a{
+    text-decoration: none;
+    color: #0044ff;
+}
+.contactos{
+    width: 100%;
+    height: auto;
+    background: #f00 hidden;
+    justify-content: center;
+    display: flex;
+    padding: 30px;
+    gap: 20px;
+}
+.titulo-contacto h2{
+    font-size: 14pt;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: rgb(31, 31, 228);
+}
+.titulo-contacto h1{
+    margin-bottom: 5px;
+}
+.paragrafo-contacto{
+    line-height: 1.3;
+    width: 70%;
+    border: 1px solid #000 hidden;
+}
+.logo-contacto{
+    border: 1px solid #000 hidden;
+    width: 20%;
+}
+.logo-contacto img{
+    width: 300px;
+    height: 125px;
+}
+.conteudo-contacto{
+    border: 1px solid #000 hidden;
+    width: 40%;
+    margin-left: 90px;
+}
+.botao-contacto{
+    border: 1px solid #000 hidden;
+    width: 20%;
+    padding: 10px;
+}
+.botao-contacto button{
+    width: 220px;
+    height: 50px;
+    font-weight: bold;
+    background: linear-gradient(to right, #0044ff, #007bff);
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 70px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+footer{
+    width: 100%;
+    height: auto;
+    background: linear-gradient(to right, #f5f5f5, #e8e8e8);
+    padding: 40px 0;
+}
+.logo-rodape img{
+    width: 180px;
+    height: 70px;
+}
+.descricao-rodape p{
+    font-weight: bold;
+}
+.conteudo-footer{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px;
+}
+.conteudo-logo-rodape{
+    border: 1px solid #000 hidden;
+    text-align: center;
+}
+.titulo-navegacao-footer{
+    margin-bottom: 10px;
+}
+.navegacao-footer nav ul{
+    list-style: none;
+}
+.navegacao-footer nav ul li{
+    margin-bottom: 5px;
+}
+.navegacao-footer nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+.localizacao-footer i{
+    margin-right: 10px;
+}
+.informacoes{
+    text-align: center;
+    border-top: 1px solid #fff;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.redes-sociais i{
+  font-size: 18px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+.redes-sociais i:hover{
+  color: #0044ff;
+  transform: scale(1.2);
+}
+/* Configuracao para monitor */
+@media (min-width:1440px){
+    body{
+        background: #f00;
+    }
+}
