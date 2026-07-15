@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cabecalho{
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to right, #f2f2f2, #e0e0e0);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+.logo-titulo img{
+    width: 290px;
+    height: 100px;
+    margin-left: 40px;
+    /* 
+    color: rgb(31, 31, 228); */
+}
+/* .navegacao{
+    border: 1px solid #000;
+} */
+.navegacao nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 20px 25px;
+}
+.navegacao nav ul li{
+    margin-right: 40px;
+}
+.navegacao nav ul li a{
+    text-decoration: none;
+    padding-bottom: 38px;
+    color:#000;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.navegacao nav ul li a:hover{
+    color: rgb(31, 31, 228);
+    border-bottom: 2px solid rgb(31, 31, 228);
+
+}
+.solicitar-servico button{
+    width: 150px;
+    height: 50px;
+    font-weight: bold;
+    background-color: rgb(31, 31, 228);
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 70px;
+    transition: all 0.3s ease;
+}
+.banner{
+    width: 100%;
+    height: auto;
+    background: #f00 hidden;
+    padding: 20px;
+    display: flex;
+    gap: 90px;
+}
+.conteudo-banner-esquerda{
+    border: 1px solid #000 hidden;
+    width: 60%;
+    height: 400px;
+    margin: 50px;
+}
+.titulo-esquerda h1, h2{
+    border: 1px solid #000 hidden;
+}
+.titulo-esquerda h2{
+    font-size: 16pt;
+    margin-bottom: 10px;
+    font-weight: normal;
+    color: rgb(31, 31, 228);
+}
+.titulo-esquerda h1{
+    font-size:30pt;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.titulo-esquerda p{
+    font-size: 18pt;
+    margin-bottom: 20px;
+    color: rgb(31, 31, 228);
+    
+}
+.paragrafo-esquerda{
+    width: 70%;
+    line-height: 1.4;
+    border: #000 1px solid hidden;
+    margin-bottom: 20px;
+}
+.conteudo-banner-direita{
+    border: #000 solid 1px hidden;
+    width: 40%;
+    height: 420px;
+    margin: 50px;
+}
+.img-direita{
+    border: #fb0 solid 1px;
+    width: 100%;
+    height: 400px;
+    padding: 20px;
+    border-radius: 100%;
+    border: 2px dashed #0044ff;
+    box-shadow: 0 0 15px rgba(0, 68, 255, 0.2)
+}
+.img-direita img{
+    border-radius: 100%;
+    width: 100%;
+    height: 400px;
+     animation: pulse 3s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 10px rgba(0, 68, 255, 0.3); }
+  50% { box-shadow: 0 0 25px rgba(0, 68, 255, 0.6); }
+  100% { box-shadow: 0 0 10px rgba(0, 68, 255, 0.3); }
+}
+.botao-esquerda button{
+    width: 250px;
+    height: 40px hidden;
+    padding: 25px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    margin-bottom: 40px;
+}
+.btn1{
+    background-color: rgb(31, 31, 228);
+    color: #fff;
+    margin-right: 10px;
+}
+.btn2{
+    outline: 1px solid rgb(31, 31, 228);
+    color: rgb(31, 31, 228);
+    background: #fff;
+}
+.rede-socias-esquerda{
+    display: flex;
+    gap: 20px;
+
+}
+.rede-socias-esquerda i{
+    font-size: 18pt;
+}
+.rede-socias-esquerda div{
+    border: 1px solid rgb(31, 31, 228);
+    padding: 18px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.rede-socias-esquerda div:hover{
+    transform: scale(1.2);
+}
+
